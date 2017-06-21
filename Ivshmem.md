@@ -17,7 +17,26 @@ Using some command line parameters of the server you can customize the size of t
 ```bash
 qemu-system-x86_64 <your regular options> -chardev socket,path=/tmp/ivshmem_socket,id=ivshmem -device ivshmem_doorbell,chardev=ivshmem
 ```
-Of course `qemu` can be substituted by `kvm` here if your computer and setup allows it.
+Of course `qemu` can be substituted by `kvm` here if your computer and setup allows it. The server running in the foreground should output a few lines.
+
+3. __(Guest)__ In the booted guest, clone this repository:
+```bash
+git clone https://github.com/henning-schild/ivshmem-guest-code.git
+```
+
+4. __(Guest)__ Compile the kernel module in `kernel_module/uio` and insert it:
+```bash
+modprobe uio
+insmod uio_ivshmem.o
+```
+
+This should create a character device file in `/dev/uio0`.
+
+5. Going further:
+Me speculating:
+* Mapping the shared memory in the host: I guess it should be done through `/dev/shm/ivshmem` (or any name you gave to the server through the `-M` parameter at launch time)
+* Sending interrupts from the host: study the code of `ivshmem_client` (present in qemu sources, in `contrib/ivshmem-client`
+* Mapping the memory and receiving interrupts in the guest: study the examples in the `uio` folder of the git repository `ivshmem-guest-code`.
 
 ### Links
 * https://www.linux-kvm.org/images/e/e8/0.11.Nahanni-CamMacdonell.pdf
