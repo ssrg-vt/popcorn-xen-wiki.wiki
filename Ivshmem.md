@@ -7,11 +7,14 @@ Basic usage:
 ./ivshmem-server -F -v
 ```
 
+If you get an error, _address already in use_/_cannot bind_, try deleting the file `rm /tmp/ivshmem_socket`.
+
 
 2. __(Host)__ Launch a guest using the additional following qemu parameters:
 ```bash
-
+qemu-system-x86_64 -chardev socket,path=/tmp/ivshmem_socket,id=ivshmem -device ivshmem_doorbell,chardev=ivshmem
 ```
+of course `qemu` can be substituted by `kvm` here if your computer and setup allows it.
 
 
 ### Links
