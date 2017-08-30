@@ -33,43 +33,75 @@ libnl-cli-3-200 libnl-3-dev gettext libfdt-dev multiboot wget libpci-dev liblzma
 ### Downloading Xen sources
 
 Using git we get the last version of Xen:
+```
 cd ~
 git clone git://xenbits.xen.org/xen.git
-Compiling Xen
+```
+
+### Compiling Xen
 
 First, switch to the stable branch. In xen source folder:
+```
 git checkout -b stable-4.7
+```
+
 Then, edit the file `Config.mk` at the root of Xen sources, set value of line `debug ?= x` to `y` or `n` if you want to compile Xen with debug information or not. At the end of this file, also set `CONFIG_TESTS ?= x` to `n`.
+
 Then, in the xen source folder:
-./configure
-<profiling options> make -j<your number of cpus+1> install
+```
+./configure <profiling options> make -j<your number of cpus+1> install
+```
+
 Note that you can set some profiling options at compile time. Note also that they add some overhead. The profiling options are:
-"lock_profile=y" for lock profiling information using the "xenlockprof" program shipped with Xen.
-"perfc=y perfc_arrays=y" for various performance counters available using the "xenperf" program, also shipped with Xen.
+- `lock_profile=y` for lock profiling information using the `xenlockprof` program shipped with Xen.
+- `perfc=y perfc_arrays=y` for various performance counters available using the `xenperf` program, also shipped with Xen.
+
 One-liner for easy copy-paste:
+```
 # Without perf options:
 ./configure && make -j`grep -c '^processor' /proc/cpuinfo` install
 # With perf ooptions:
 ./configure && lock_profile=y perfc=y perfc_arrays=y make -j`grep -c '^processor' /proc/cpuinfo` install
+```
+
 After this finishes, some manual steps are needed. First, Update the dynamic linker path and the debian services initialization system:
+```
 sudo ldconfig
 sudo update-rc.d xencommons defaults 19 18
 sudo update-rc.d xendomains defaults 21 20
 sudo update-rc.d xen-watchdog defaults 22 23
+```
+
 Next, set up the xen virtual file system mount at boot time. Add to `/etc/fstab` the following line:
+```
 none /proc/xen xenfs defaults,nobootwait 0 0
-The noobootwait option is quite important here if you want to alternatively boot xen and regular Linux (because regular Linux does not know how to mount xenfs and will hang).
+```
+
+The ```noobootwait``` option is quite important here if you want to alternatively boot Xen and regular Linux (because regular Linux does not know how to mount xenfs and will hang).
+
 Then, set up grub to start into Xen by default and update grub configuration:
+```
 sudo mv /etc/grub.d/20_linux_xen /etc/grub.d/09_linux_xen
 sudo update-grub
+```
+
 Finally, reboot. You can check Xen is actually running by listing the active domains:
+```
 sudo xl list
 Name ID Mem VCPUs State Time(s)
 Domain-0 0 3915 4 r----- 13.8
-VCPU hotplug problems
+```
+
+## VCPU hotplug problems
 
 With paravirtualization, VCPUs can be added and removed with this command:
+```
 sudo xl vcpu-set <domain name> <number of vcpus>
+```
+
 If you can remove VCPUs but not add VCPUs, try the following: edit or create the file `/etc/udev/rules.d/cpu-online.rules` to:
+```
 SUBSYSTEM=="cpu",ACTION=="add",RUN+="/bin/sh -c '[ ! -e /sys$devpath/online ] || echo 1 > /sys$devpath/online'"
+```
+
 Source: http://wiki.xen.org/wiki/Paravirt_Linux_CPU_Hotplug.
