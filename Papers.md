@@ -11,8 +11,8 @@ Here is a list of papers talking about unikernels:
 - [**The Case for the Superfluid Cloud**](https://www.usenix.org/system/files/conference/hotcloud15/hotcloud15-manco.pdf), _HotCloud15_
 - [**Enabling Fine-Grained Edge Offloading for IoT**](http://dl.acm.org/citation.cfm?id=3132009), _SIGCOMM17_ (Poster)
 - [**On the Fly TCP Acceleration with Miniproxy**](https://arxiv.org/pdf/1605.06285.pdf), _HotMiddleBox16_
-- [**FADES: Fine-Grained Edge Offloading with Unikernels**](http://dl.acm.org/citation.cfm?id=3094412), _HotConNet17
-- [**Enterprise IoT security and scalability: how unikernels can improve the status Quo**](http://aura.abdn.ac.uk/bitstream/handle/2164/7988/PID4488667.pdf), UUC16
+- [**FADES: Fine-Grained Edge Offloading with Unikernels**](http://dl.acm.org/citation.cfm?id=3094412), _HotConNet17_
+- [**Enterprise IoT security and scalability: how unikernels can improve the status Quo**](http://aura.abdn.ac.uk/bitstream/handle/2164/7988/PID4488667.pdf), _UUC16_
 
 Some general info about unikernels: this website, in particular have a look at the "Project" tab:
 http://unikernel.org/
