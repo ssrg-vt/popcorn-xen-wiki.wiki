@@ -1,6 +1,6 @@
 Note that Xen will not work with this setup:
 - It needs a compatible bootloader (i.e. a very recent verison of gub)
- - This can be solved by compiling grub from source for aarch64. [Here](https://github.com/ssrg-vt/popcorn-xen-wiki/wiki/Grub-for-Xen-on-aarch64) is a little guide.
+  - This can be solved by compiling grub from source for aarch64. [Here](https://github.com/ssrg-vt/popcorn-xen-wiki/wiki/Grub-for-Xen-on-aarch64) is a little guide.
 - It also need support by qemu for GIC (arm Generic Interrupt Controller) version 3. Currently, qemu emulates GICv2 (not compatible with Xen aarch64) and only supports GICv3 when running on an arm64 host.
 
 This was done with a host Ubuntu 14.04 x86_64. Some info described here is taken from there: https://wiki.ubuntu.com/ARM64/QEMU. Note that there is a super-automated script that does basically the same thing as what is described here, you can get it there: https://github.com/olivierpierre/qemu-arch64
