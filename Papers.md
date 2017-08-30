@@ -3,10 +3,9 @@ Here is a list of papers talking about unikernels:
 - [**Unikernels: Library Operating Systems for the Cloud**](http://anil.recoil.org/papers/2013-asplos-mirage.pdf), _ASPLOS13_ (MirageOS)
 - [**Rump Kernels: No OS? No Problem!**](https://www.usenix.org/system/files/login/articles/login_1410_03_kantee.pdf), _;login14_
 - [**IncludeOS: A minimal, resource efficient unikernel for cloud services**](https://folk.uio.no/paalee/publications/2015-cloudcom.pdf), (CloudCom15)
-- **Unikernels: Rise of the Virtual Library Operating System**, _ACM Queue 2014_ (MirageOS)
-- **Jitsu: Just-In-Time Summoning of Unikernels**, _NSDI 2015_ (MirageOS)
-- **Cooperation and Security Isolation of Library OSes for Multi-Process Applications** _EuroSys 2014_ (Graphene)
-
+- [**Unikernels: Rise of the Virtual Library Operating System**](http://queue.acm.org/detail.cfm?id=2566628), _ACM Queue 2014_ (MirageOS)
+- [**Jitsu: Just-In-Time Summoning of Unikernels**](https://www.usenix.org/system/files/conference/nsdi15/nsdi15-paper-madhavapeddy.pdf), _NSDI 2015_ (MirageOS)
+- [**Cooperation and Security Isolation of Library OSes for Multi-Process Applications**](http://spin2013.cs.sunysb.edu/~porter/pubs/tsai14graphene.pdf) _EuroSys 2014_ (Graphene)
 
 Some general info about unikernels: this website, in particular have a look at the "Project" tab:
 http://unikernel.org/
