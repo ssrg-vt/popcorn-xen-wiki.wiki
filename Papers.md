@@ -16,3 +16,6 @@ Here is a list of papers talking about unikernels:
 
 Some general info about unikernels: this website, in particular have a look at the "Project" tab:
 http://unikernel.org/
+
+Not a paper, but interesting:
+https://www.sigarch.org/leave-your-os-at-home-the-rise-of-library-operating-systems/
