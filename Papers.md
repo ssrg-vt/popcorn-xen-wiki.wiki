@@ -22,3 +22,6 @@ http://unikernel.org/
 
 Not a paper, but interesting:
 https://www.sigarch.org/leave-your-os-at-home-the-rise-of-library-operating-systems/
+
+Profiling unikernels::
+http://www.brendangregg.com/blog/2016-01-27/unikernel-profiling-from-dom0.html
