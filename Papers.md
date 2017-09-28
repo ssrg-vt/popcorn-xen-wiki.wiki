@@ -16,6 +16,7 @@ Here is a list of papers talking about unikernels:
 - [**Making the Case for Highly Efficient Multicore Enabled Unikernels With IncludeOS**](https://s3.amazonaws.com/academia.edu.documents/51935992/cloud_computing_2017_full.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1506032443&Signature=rG0TWnFneEUY7Ik%2FmPCbvMBiMvs%3D&response-content-disposition=inline%3B%20filename%3DCLOUD_COMPUTING_2017_Athens_Greece_CLOUD.pdf#page=21), _CLOUD COMPUTING 17_
 - [**A Performance Survey of Lightweight Virtualization Techniques**](https://link.springer.com/content/pdf/10.1007%2F978-3-319-67262-5_3.pdf), _Springer LNCS17_
 - [**NFaaS: Named Function as a Service**](https://www.researchgate.net/profile/Ioannis_Psaras/publication/319925427_NFaaS_named_function_as_a_service/links/59c4aad0a6fdccc7190e7806/NFaaS-named-function-as-a-service.pdf), _ICN17_
+- [**uniprof: A Unikernel Stack Profiler**](http://flosch.eu/papers/2017-sigcomm-uniprof.pdf), _SIGCOMM17_ (poster)
 
 Some general info about unikernels: this website, in particular have a look at the "Project" tab:
 http://unikernel.org/
@@ -23,5 +24,5 @@ http://unikernel.org/
 Not a paper, but interesting:
 https://www.sigarch.org/leave-your-os-at-home-the-rise-of-library-operating-systems/
 
-Profiling unikernels::
+Profiling unikernels:
 http://www.brendangregg.com/blog/2016-01-27/unikernel-profiling-from-dom0.html
