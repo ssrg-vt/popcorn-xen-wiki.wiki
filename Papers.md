@@ -19,7 +19,7 @@ Here is a list of papers talking about unikernels:
 - [**NFaaS: Named Function as a Service**](https://www.researchgate.net/profile/Ioannis_Psaras/publication/319925427_NFaaS_named_function_as_a_service/links/59c4aad0a6fdccc7190e7806/NFaaS-named-function-as-a-service.pdf), _ICN17_
 - [**uniprof: A Unikernel Stack Profiler**](http://flosch.eu/papers/2017-sigcomm-uniprof.pdf), _SIGCOMM17_ (poster)
 - [**Consolidate IoT Edge Computing with
-Lightweight Virtualization**](http://home.in.tum.de/~ding/files/netmag-pre-camera.pdf) _IEEE Network_
+Lightweight Virtualization**](http://home.in.tum.de/~ding/files/netmag-pre-camera.pdf) _IEEE Network_ (Actually I'm not sure if this is published or not, be careful!)
 
 Some general info about unikernels: this website, in particular have a look at the "Project" tab:
 http://unikernel.org/
