@@ -20,6 +20,7 @@ Here is a list of papers talking about unikernels:
 - [**uniprof: A Unikernel Stack Profiler**](http://flosch.eu/papers/2017-sigcomm-uniprof.pdf), _SIGCOMM17_ (poster)
 - [**Consolidate IoT Edge Computing with
 Lightweight Virtualization**](http://home.in.tum.de/~ding/files/netmag-pre-camera.pdf) _IEEE Network_ (Actually I'm not sure if this is published or not, be careful!)
+- [**ClickOS and the art of network function virtualization**](https://www.usenix.org/system/files/conference/nsdi14/nsdi14-paper-martins.pdf) _NSDI'14_
 
 Some general info about unikernels: this website, in particular have a look at the "Project" tab:
 http://unikernel.org/
