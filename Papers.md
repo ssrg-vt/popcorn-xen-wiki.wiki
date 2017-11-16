@@ -21,6 +21,7 @@ Here is a list of papers talking about unikernels:
 - [**Consolidate IoT Edge Computing with
 Lightweight Virtualization**](http://home.in.tum.de/~ding/files/netmag-pre-camera.pdf) _IEEE Network_ (Actually I'm not sure if this is published or not, be careful!)
 - [**ClickOS and the art of network function virtualization**](https://www.usenix.org/system/files/conference/nsdi14/nsdi14-paper-martins.pdf) _NSDI'14_
+- [**Time provisioning Evaluation of KVM, Docker and Unikernels in a Cloud Platform**](http://ieeexplore.ieee.org/document/7515699/#full-text-section) _CCGRID'16_
 
 Some general info about unikernels: this website, in particular have a look at the "Project" tab:
 http://unikernel.org/
