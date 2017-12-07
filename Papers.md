@@ -23,6 +23,7 @@ Lightweight Virtualization**](http://home.in.tum.de/~ding/files/netmag-pre-camer
 - [**ClickOS and the art of network function virtualization**](https://www.usenix.org/system/files/conference/nsdi14/nsdi14-paper-martins.pdf) _NSDI'14_
 - [**Time provisioning Evaluation of KVM, Docker and Unikernels in a Cloud Platform**](http://ieeexplore.ieee.org/document/7515699/#full-text-section) _CCGRID'16_
 - [**The serverless trilemma: function composition for serverless computing**](https://dl.acm.org/citation.cfm?id=3133855) _Onward! 2017_
+- [**EdgeCourier: An Edge-hosted Personal Service for Low-bandwidth Document Synchronization in Mobile Cloud Storage Services**](http://www.cs.binghamton.edu/~zhangy/paper/EdgeCourier-SEC17.pdf) _SEC'17_
 
 Some general info about unikernels: this website, in particular have a look at the "Project" tab:
 http://unikernel.org/
