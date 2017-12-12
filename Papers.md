@@ -24,6 +24,8 @@ Lightweight Virtualization**](http://home.in.tum.de/~ding/files/netmag-pre-camer
 - [**Time provisioning Evaluation of KVM, Docker and Unikernels in a Cloud Platform**](http://ieeexplore.ieee.org/document/7515699/#full-text-section) _CCGRID'16_
 - [**The serverless trilemma: function composition for serverless computing**](https://dl.acm.org/citation.cfm?id=3133855) _Onward! 2017_
 - [**EdgeCourier: An Edge-hosted Personal Service for Low-bandwidth Document Synchronization in Mobile Cloud Storage Services**](http://www.cs.binghamton.edu/~zhangy/paper/EdgeCourier-SEC17.pdf) _SEC'17_
+- [**Communication, Compute and Caching (3C) at the edge: The cornerstone
+for building a versatile 5G ecosystem**](https://www.researchgate.net/profile/Evangelos_Markakis/publication/321143166_Computing_Caching_and_Communication_at_the_Edge_The_Cornerstone_for_Building_a_Versatile_5G_Ecosystem/links/5a1bea794585155c26ae0dd0/Computing-Caching-and-Communication-at-the-Edge-The-Cornerstone-for-Building-a-Versatile-5G-Ecosystem.pdf) _IEEE Communications Magazine_
 
 Some general info about unikernels: this website, in particular have a look at the "Project" tab:
 http://unikernel.org/
