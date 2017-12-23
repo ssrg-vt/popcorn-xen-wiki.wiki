@@ -27,6 +27,8 @@ Lightweight Virtualization**](http://home.in.tum.de/~ding/files/netmag-pre-camer
 - [**EdgeCourier: An Edge-hosted Personal Service for Low-bandwidth Document Synchronization in Mobile Cloud Storage Services**](http://www.cs.binghamton.edu/~zhangy/paper/EdgeCourier-SEC17.pdf) _SEC'17_
 - [**Communication, Compute and Caching (3C) at the edge: The cornerstone
 for building a versatile 5G ecosystem**](https://www.researchgate.net/profile/Evangelos_Markakis/publication/321143166_Computing_Caching_and_Communication_at_the_Edge_The_Cornerstone_for_Building_a_Versatile_5G_Ecosystem/links/5a1bea794585155c26ae0dd0/Computing-Caching-and-Communication-at-the-Edge-The-Cornerstone-for-Building-a-Versatile-5G-Ecosystem.pdf) _IEEE Communications Magazine_
+- [**An Architecture for Reliable Industry 4.0
+Appliances**](https://www.atiner.gr/papers/COM2017-2327.pdf)
 
 ## Misc.
 
