@@ -32,13 +32,11 @@ Appliances**](https://www.atiner.gr/papers/COM2017-2327.pdf)
 
 ## Misc.
 
-A thesis about unikernels live updates: https://www.duo.uio.no/bitstream/handle/10852/59240/live-updating-unikernels.pdf?sequence=45
-
-Some general info about unikernels: this website, in particular have a look at the "Project" tab:
+- A thesis about unikernels live updates: https://www.duo.uio.no/bitstream/handle/10852/59240/live-updating-unikernels.pdf?sequence=45
+- Some general info about unikernels: this website, in particular have a look at the "Project" tab:
 http://unikernel.org/
-
-Not a paper, but interesting:
+- Not a paper, but interesting:
 https://www.sigarch.org/leave-your-os-at-home-the-rise-of-library-operating-systems/
-
-Profiling unikernels:
+- Profiling unikernels:
 http://www.brendangregg.com/blog/2016-01-27/unikernel-profiling-from-dom0.html
+- Master thesis about unikernels and DevOps/CI/teting pipeline:  https://www.duo.uio.no/bitstream/handle/10852/59234/final_complete_version_2017_08_01.pdf?sequence=1
