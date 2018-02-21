@@ -41,4 +41,4 @@ https://www.sigarch.org/leave-your-os-at-home-the-rise-of-library-operating-syst
 - Profiling unikernels:
 http://www.brendangregg.com/blog/2016-01-27/unikernel-profiling-from-dom0.html
   - There is also the X-ray profiler used in HermitCore: https://github.com/RWTH-OS/HermitCore/tree/master/usr/xray
-- Master thesis about unikernels and DevOps/CI/teting pipeline:  https://www.duo.uio.no/bitstream/handle/10852/59234/final_complete_version_2017_08_01.pdf?sequence=1
+- Master thesis about unikernels and DevOps/CI/testing pipeline:  https://www.duo.uio.no/bitstream/handle/10852/59234/final_complete_version_2017_08_01.pdf?sequence=1
