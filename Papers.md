@@ -43,3 +43,4 @@ http://www.brendangregg.com/blog/2016-01-27/unikernel-profiling-from-dom0.html
   - There is also the X-ray profiler used in HermitCore: https://github.com/RWTH-OS/HermitCore/tree/master/usr/xray
 - Master thesis about unikernels and DevOps/CI/testing pipeline:  https://www.duo.uio.no/bitstream/handle/10852/59234/final_complete_version_2017_08_01.pdf?sequence=1
 - Not published paper? https://www.researchgate.net/profile/Bob_Duncan/publication/323295473_Using_Unikernels_to_Address_the_Cloud_Forensic_Problem_and_help_Achieve_EU_GDPR_Compliance/links/5a8c97cca6fdcc786eafd9dc/Using-Unikernels-to-Address-the-Cloud-Forensic-Problem-and-help-Achieve-EU-GDPR-Compliance.pdf
+- Paper from MirageOS guys, not published yet I guess: http://kcsrk.info/papers/osmose_feb_18.pdf
