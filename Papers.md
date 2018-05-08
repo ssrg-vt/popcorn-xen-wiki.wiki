@@ -1,5 +1,6 @@
 ## Papers
 Here is a list of papers talking about unikernels:
+- https://www.sciencedirect.com/science/article/pii/S0167739X17329734
 - [**My VM is Lighter (and Safer) than your Container**](http://sysml.neclab.eu/projects/lightvm/lightvm.pdf), _SOSP17_
 - [**Unikernels: Library Operating Systems for the Cloud**](http://anil.recoil.org/papers/2013-asplos-mirage.pdf), _ASPLOS13_ (MirageOS)
 - [**Unikernels: Rise of the Virtual Library Operating System**](http://queue.acm.org/detail.cfm?id=2566628), _ACM Queue 2014_ (MirageOS)
