@@ -31,9 +31,10 @@ for building a versatile 5G ecosystem**](https://www.researchgate.net/profile/Ev
 - [**An Architecture for Reliable Industry 4.0
 Appliances**](https://www.atiner.gr/papers/COM2017-2327.pdf)
 - [**Running Multi-Process Applications on Unikernel-based VMs**](https://orum.in/sosp2017-mkanatsu-abstract.pdf) _SOSP17 Poster_ ([Poster](https://orum.in/sosp2017-mkanatsu-poster.pdf))
+- [**Uniguard: Protecting Unikernel using Intel SGX**](https://ieeexplore.ieee.org/abstract/document/8360317/)
 
 ## Misc.
-
+- A book about unikernels: https://theswissbay.ch/pdf/_to_sort/O'Reilly/unikernels.pdf
 - A thesis about unikernels live updates: https://www.duo.uio.no/bitstream/handle/10852/59240/live-updating-unikernels.pdf?sequence=45
 - Some general info about unikernels: this website, in particular have a look at the "Project" tab:
 http://unikernel.org/
