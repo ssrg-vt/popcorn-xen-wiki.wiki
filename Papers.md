@@ -35,6 +35,7 @@ Appliances**](https://www.atiner.gr/papers/COM2017-2327.pdf)
 - [**Elastic Content Distribution Based on Unikernels and Change-Point Analysis**](https://www.researchgate.net/profile/Lefteris_Mamatas/publication/325206124_Elastic_Content_Distribution_Based_on_Unikernels_and_Change-Point_Analysis/links/5afdcae9458515e9a535d2f6/Elastic-Content-Distribution-Based-on-Unikernels-and-Change-Point-Analysis.pdf) _Europeean Wireless 2018_
 - [**Blip: JIT and Footloose On The Edge**](https://arxiv.org/pdf/1806.00039.pdf) Unpublished?
 - [**Unikernel-based Approach for Software-Defined Security in Cloud Infrastructures**](https://hal.inria.fr/hal-01798793/document) _IEEE NOMS 2018_
+- [**Enhancing Cloud Security and Privacy: The Unikernel Solution**](http://aura.abdn.ac.uk/bitstream/handle/2164/8524/AAB02.pdf)
 
 ## Misc.
 - A book about unikernels: https://theswissbay.ch/pdf/_to_sort/O'Reilly/unikernels.pdf
