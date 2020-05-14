@@ -37,9 +37,9 @@ Appliances**](https://www.atiner.gr/papers/COM2017-2327.pdf)
 - [**Unikernel-based Approach for Software-Defined Security in Cloud Infrastructures**](https://hal.inria.fr/hal-01798793/document) _IEEE NOMS 2018_
 - [**Enhancing Cloud Security and Privacy: The Unikernel Solution**](http://aura.abdn.ac.uk/bitstream/handle/2164/8524/AAB02.pdf)
 - [**Iso-UniK: lightweight multi-process unikernel through memory protection keys**]( https://cybersecurity.springeropen.com/articles/10.1186/s42400-020-00051-9) 
-- [**A Linux in Unikernel Clothing**](https://hckuo.github.io/pdfs/lupine.pdf)
-- [**SEUSS: skip redundant paths to make serverless fast**](https://dl.acm.org/doi/abs/10.1145/3342195.3392698)
-- [**KylinX: A Dynamic Library Operating System for Simplified and Efficient Cloud Virtualization**](https://www.usenix.org/system/files/conference/atc18/atc18-zhang-yiming.pdf)
+- [**A Linux in Unikernel Clothing**](https://hckuo.github.io/pdfs/lupine.pdf) Eurosys'20
+- [**SEUSS: skip redundant paths to make serverless fast**](https://dl.acm.org/doi/abs/10.1145/3342195.3392698) Eurosys'20
+- [**KylinX: A Dynamic Library Operating System for Simplified and Efficient Cloud Virtualization**](https://www.usenix.org/system/files/conference/atc18/atc18-zhang-yiming.pdf) ATC'18
 
 ## Misc.
 - A book about unikernels: https://theswissbay.ch/pdf/_to_sort/O'Reilly/unikernels.pdf
